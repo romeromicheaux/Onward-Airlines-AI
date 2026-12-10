@@ -1,0 +1,23 @@
+{
+    "timestamp": "2026-11-12T22:06:33.402099+00:00",
+    "passenger_request": {
+        "flight_number": "AA1234",
+        "origin": "DFW",
+        "destination": "MIA",
+        "delay_minutes": 180,
+        "passengers": 6,
+        "travel_together": true
+    },
+    "action": {
+        "status": "APPROVED",
+        "flight_number": "DL4455",
+        "message": "Passenger approved the selected flight.",
+        "next_action": "Submit rebooking request."
+    },
+    "evaluation": {
+        "result": "PASS",
+        "expected": "DL4455",
+        "actual": "DL4455",
+        "reason": "Passenger approved an eligible replacement flight."
+    }
+}

@@ -1,0 +1,147 @@
+[
+    {
+        "confirmation_number": "RB-F8B39EBA",
+        "booking_type": "SIMULATION",
+        "status": "CONFIRMED_SIMULATION",
+        "original_flight": "AA1234",
+        "new_flight": "AA9012",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "created_at": "2026-11-08T20:17:34.881166+00:00"
+    },
+    {
+        "confirmation_number": "RB-BC00836B",
+        "booking_type": "SIMULATION",
+        "status": "CONFIRMED_SIMULATION",
+        "original_flight": "AA1234",
+        "new_flight": "AA9012",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "created_at": "2026-11-08T20:42:43.140026+00:00"
+    },
+    {
+        "confirmation_number": "RB-D7E1F95E",
+        "booking_type": "SIMULATION",
+        "status": "CONFIRMED_SIMULATION",
+        "original_flight": "AA1234",
+        "new_flight": "AA5678",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "created_at": "2026-11-08T22:34:35.750701+00:00"
+    },
+    {
+        "confirmation_number": "RB-FDAC3365",
+        "booking_type": "SIMULATION",
+        "status": "CONFIRMED_SIMULATION",
+        "original_flight": "AA1234",
+        "new_flight": "AA5678",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "created_at": "2026-11-08T22:34:35.753194+00:00"
+    },
+    {
+        "confirmation_number": "RB-08DD3DD2",
+        "original_flight": "AA1234",
+        "new_flight": "DL4455",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "arrival": "2026-11-10T19:30",
+        "status": "CONFIRMED_SIMULATION",
+        "created_at": "2026-11-10T01:22:42.500270+00:00"
+    },
+    {
+        "confirmation_number": "RB-461DE2A1",
+        "original_flight": "AA1234",
+        "new_flight": "DL4455",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "arrival": "2026-11-10T19:30",
+        "status": "CONFIRMED_SIMULATION",
+        "created_at": "2026-11-10T11:10:02.564437+00:00"
+    },
+    {
+        "confirmation_number": "RB-BFD32D26",
+        "original_flight": "AA1234",
+        "new_flight": "DL4455",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "arrival": "2026-11-10T19:30",
+        "status": "CONFIRMED_SIMULATION",
+        "created_at": "2026-11-10T12:35:46.192585+00:00"
+    },
+    {
+        "confirmation_number": "RB-4038FA07",
+        "original_flight": "AA1234",
+        "new_flight": "AA5678",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "arrival": "2026-11-10T19:30",
+        "status": "CONFIRMED_SIMULATION",
+        "created_at": "2026-11-10T17:18:27.960610+00:00"
+    },
+    {
+        "confirmation_number": "RB-E34290F2",
+        "original_flight": "AA1234",
+        "new_flight": "AA5678",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "arrival": "2026-11-10T19:30",
+        "simulated_pricing": {
+            "per_passenger": "50.00",
+            "group_total": "300.00",
+            "currency": "USD",
+            "passengers": 6,
+            "basis": "per_passenger",
+            "simulated": true
+        },
+        "status": "CONFIRMED_SIMULATION",
+        "created_at": "2026-11-10T18:55:49.645450+00:00"
+    },
+    {
+        "confirmation_number": "RB-34BBA8A8",
+        "original_flight": "AA1234",
+        "new_flight": "DL4455",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "arrival": "2026-11-10T19:30",
+        "simulated_pricing": {
+            "per_passenger": "0.00",
+            "group_total": "0.00",
+            "currency": "USD",
+            "passengers": 6,
+            "basis": "per_passenger",
+            "simulated": true
+        },
+        "status": "CONFIRMED_SIMULATION",
+        "created_at": "2026-11-10T20:00:15.578143+00:00"
+    },
+    {
+        "confirmation_number": "RB-CFD6C666",
+        "original_flight": "AA1234",
+        "new_flight": "DL4455",
+        "origin": "DFW",
+        "destination": "MIA",
+        "passengers": 6,
+        "arrival": "2026-11-10T19:30",
+        "simulated_pricing": {
+            "per_passenger": "0.00",
+            "group_total": "0.00",
+            "currency": "USD",
+            "passengers": 6,
+            "basis": "per_passenger",
+            "simulated": true
+        },
+        "status": "CONFIRMED_SIMULATION",
+        "created_at": "2026-11-12T22:06:33.400136+00:00"
+    }
+]

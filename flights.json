@@ -1,0 +1,61 @@
+
+[
+  {
+    "flight_number": "AA5678",
+    "airline": "American Airlines",
+    "origin": "DFW",
+    "destination": "MIA",
+    "arrival": "2026-11-10T19:30",
+    "available_seats": 8,
+    "additional_cost": {
+      "amount": 50,
+      "currency": "USD",
+      "basis": "per_passenger",
+      "simulated": true
+    }
+  },
+  {
+    "flight_number": "AA9012",
+    "airline": "American Airlines",
+    "origin": "DFW",
+    "destination": "MIA",
+    "arrival": "2026-11-10T20:45",
+    "available_seats": 7,
+    "additional_cost": {
+      "amount": 0,
+      "currency": "USD",
+      "basis": "per_passenger",
+      "simulated": true
+    }
+  },
+  {
+    "flight_number": "DL4455",
+    "airline": "Delta Air Lines",
+    "origin": "DFW",
+    "destination": "MIA",
+    "arrival": "2026-11-10T19:30",
+    "available_seats": 10,
+    "additional_cost": {
+      "amount": 0,
+      "currency": "USD",
+      "basis": "per_passenger",
+      "simulated": true
+    }
+  },
+  {
+    "flight_number": "UA7788",
+    "airline": "United Airlines",
+    "origin": "DFW",
+    "destination": "MIA",
+    "arrival": "2026-11-10T18:15",
+    "available_seats": 4
+  },
+  {
+    "flight_number": "AA3456",
+    "airline": "American Airlines",
+    "origin": "DAL",
+    "destination": "DEN",
+    "arrival": "2026-11-10T12:10",
+    "available_seats": 3
+  }
+]

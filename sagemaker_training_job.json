@@ -1,0 +1,52 @@
+
+{
+  "TrainingJobName": "onward-airlines-xgboost-001",
+  "AlgorithmSpecification": {
+    "TrainingImage": "257758044811.dkr.ecr.us-east-2.amazonaws.com/sagemaker-xgboost:1.7-1",
+    "TrainingInputMode": "File"
+  },
+  "RoleArn": "arn:aws:iam::489952457199:role/OnwardAirlinesSageMakerRole",
+  "InputDataConfig": [
+    {
+      "ChannelName": "train",
+      "DataSource": {
+        "S3DataSource": {
+          "S3DataType": "S3Prefix",
+          "S3Uri": "s3://onward-airlines-ml-99-2026/training/train.csv",
+          "S3DataDistributionType": "FullyReplicated"
+        }
+      },
+      "ContentType": "text/csv"
+    },
+    {
+      "ChannelName": "validation",
+      "DataSource": {
+        "S3DataSource": {
+          "S3DataType": "S3Prefix",
+          "S3Uri": "s3://onward-airlines-ml-99-2026/training/validation.csv",
+          "S3DataDistributionType": "FullyReplicated"
+        }
+      },
+      "ContentType": "text/csv"
+    }
+  ],
+  "OutputDataConfig": {
+    "S3OutputPath": "s3://onward-airlines-ml-99-2026/output/"
+  },
+  "ResourceConfig": {
+    "InstanceType": "ml.m5.large",
+    "InstanceCount": 1,
+    "VolumeSizeInGB": 10
+  },
+  "HyperParameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "auc",
+    "num_round": "200",
+    "max_depth": "4",
+    "eta": "0.1"
+  },
+  "StoppingCondition": {
+    "MaxRuntimeInSeconds": 1800
+  },
+  "EnableNetworkIsolation": false
+}
